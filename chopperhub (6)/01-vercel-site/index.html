@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChopperHub — The leaderboard</title>
+  <link rel="icon" href="public/chopperhublogo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html" aria-label="ChopperHub home"><img src="public/chopperhublogo.png" alt="" /><span>CHOPPERHUB</span></a><div id="auth-area"><a class="pill-button pill-small" href="/api/auth/login"><svg class="discord-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.54 5.36A16.4 16.4 0 0 0 15.5 4.1l-.5 1.02a15.2 15.2 0 0 0-6 0L8.5 4.1a16.4 16.4 0 0 0-4.04 1.26C1.9 9.2 1.2 12.95 1.55 16.65a16.6 16.6 0 0 0 4.98 2.51l1.2-1.63c-.66-.24-1.3-.54-1.9-.9l.47-.36c3.66 1.72 7.63 1.72 11.25 0l.48.36c-.6.36-1.24.66-1.9.9l1.2 1.63a16.6 16.6 0 0 0 4.98-2.51c.4-4.32-.68-8.03-2.77-11.29ZM8.48 15.32c-1.1 0-2-.99-2-2.2s.88-2.2 2-2.2 2 .99 2 2.2-.88 2.2-2 2.2Zm7.04 0c-1.1 0-2-.99-2-2.2s.88-2.2 2-2.2 2 .99 2 2.2-.88 2.2-2 2.2Z"/></svg><span class="login-label">Discord Login</span><span>↗</span></a></div></div></header>
+  <main class="page"><section class="leaderboard-section" aria-labelledby="leaderboard-title"><div class="section-intro"><p class="eyebrow">LIVE RANKINGS</p><h1 id="leaderboard-title">The leaderboard.</h1><p>See who is making the most noise across ChopperHub.</p></div><div class="leaderboard-card"><div class="leaderboard-toolbar"><span>All members</span><button id="refresh" class="text-button" type="button">Refresh ↻</button></div><div id="status" class="status">Loading leaderboard…</div><div class="table-wrap"><table><thead><tr><th>Rank</th><th>Username</th><th class="right">Hits</th></tr></thead><tbody id="leaderboard"></tbody></table></div></div></section></main>
+  <footer class="site-footer"><span>CHOPPERHUB</span><span>Private webhook network</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
